@@ -1,60 +1,72 @@
-## Privacy Policy
+## Contrigraph Privacy Policy
 
-Hajime Nakamura built the Contrigraph app as a Free app. This SERVICE is provided by Hajime Nakamura and is intended for use as is.
+Last updated: July 15, 2026
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Contrigraph (released as 草生やす in Japanese) is a free iPhone and iPad app built and operated by Hajime Nakamura, an independent developer. This page explains what the app collects and what it does not.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+There is no account. The app never asks for your name, email address, phone number, or date of birth, and there is nothing to sign in to.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Time Manager unless otherwise defined in this Privacy Policy.
+### Your records are not visible to me
 
-**Information Collection and Use**
+What you record in the app — the dates, the level you gave each day, and the name of your habit — is stored **only on your device and in your own iCloud account.**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+- It is stored on your device.
+- If you are signed in to iCloud, it syncs through Apple's CloudKit to **your own private iCloud database**, so the same records appear on your other devices (for example, your iPhone and your iPad).
 
-The app does use third party services that may collect information used to identify you.
+This is Apple's mechanism, and the destination is your iCloud. **I have no access to this data**, and it is never sent to any server of mine — the app has no server to send records to.
 
-Link to privacy policy of third party service providers used by the app
+The same is true of **your habit name** (free text you type, such as "Running"). Because it can contain personal details, it is **never** included in the usage measurement described below.
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
+### Usage measurement (Google Analytics for Firebase)
 
-**Log Data**
+To improve the app, I use Google's Firebase Analytics to measure **anonymous** usage. What is measured:
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+- That a day was recorded, **where it was recorded from** (the in-app button, the calendar, or a notification), and the level (a number from 0 to 4)
+- That a habit was given a name (**the name itself is never sent** — only the fact that one was set)
+- Your choice on the notification explainer screen, the outcome of the notification permission prompt, and when notifications are turned on or off and at what time
+- That records were bulk-deleted, and how many
 
-**Cookies**
+Alongside these, Firebase receives your app instance ID (an identifier assigned per app installation), device model, OS version, and approximate region. None of this is used to identify you personally, and none of it is tied to a name or an email address — I don't have those in the first place.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+- Google Privacy Policy: https://policies.google.com/privacy
+- Privacy and security in Firebase: https://firebase.google.com/support/privacy
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+### Advertising (Google AdMob)
 
-**Service Providers**
+The app is free, and to support that it shows Google AdMob banner ads at the top and bottom of the screen. To serve ads, Google may collect information such as advertising identifiers. See Google's policy for details.
 
-I may employ third-party companies and individuals due to the following reasons:
+- How Google uses data in advertising: https://policies.google.com/technologies/partner-sites
 
-- To facilitate our Service;
-- To provide the Service on our behalf;
-- To perform Service-related services; or
-- To assist us in analyzing how our Service is used.
+**The app does not ask for App Tracking Transparency (ATT) permission.** It therefore does not access the identifier (IDFA) used to track you across other companies' apps and websites, and does not perform that kind of tracking.
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+### Notifications
 
-**Security**
+If you turn notifications on, every notification is **scheduled on your device and delivered from your device** (local notifications). No data is sent to any server of mine for this purpose, and no remote push notifications are used.
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+A notification may include the habit name you typed or a streak count derived from your records, but all of that is computed on your device.
 
-**Links to Other Sites**
+### Deleting your data
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+- **Delete your records**: open Settings in the app (the gear icon) and tap "Delete all records". They are removed from this device and from any device syncing through iCloud.
+- **Delete everything**: deleting the app removes the data on your device. Data in iCloud can be managed and deleted from iOS Settings → your Apple Account → iCloud.
+- **Delete the measurement data**: the usage data described above is tied to an app instance ID held inside the app. Deleting the app deletes that ID with it, and reinstalling assigns a new one that is not connected to the old data. No request or paperwork is needed.
 
-**Children’s Privacy**
+### Children's privacy
 
-These Services do not address anyone under the age of 13\. I do not knowingly collect personally identifiable information from children under 13\. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
+The app is not directed at anyone under the age of 13, and I do not knowingly collect personally identifiable information from children under 13.
 
-**Changes to This Privacy Policy**
+### Sharing with third parties
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+Apart from Google (Firebase and AdMob) as described above, I do not share, disclose, or sell your data to anyone.
 
-**Contact Us**
+### Changes to this policy
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me.
+If this policy is updated, the new version will be posted on this page and the "last updated" date above will be revised.
+
+### Contact
+
+If you have questions about this policy, see the [support page](Contrigraph-Support).
+
+---
+
+日本語: [Contrigraph プライバシーポリシー](Contrigraph-Privacy-Policy-ja)
