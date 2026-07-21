@@ -1,6 +1,6 @@
 ## Yometan Privacy Policy
 
-Last updated: July 20, 2026
+Last updated: July 21, 2026
 
 Yometan (Japanese name "読めたん", the "App") is an iPhone / iPad app developed and provided by Hajime Nakamura as an individual. This page explains what the App does and does not collect.
 
@@ -36,6 +36,7 @@ Examples of what is measured:
 - That words were exported (how many)
 - That the paywall was shown, and that a Pro purchase or a tip was made
 - That the initial vocabulary check was completed (the estimated level band)
+- That an App Store review prompt (a request to rate the app) was shown
 
 In connection with this, Firebase obtains information such as an app instance ID (an identifier assigned per app installation), device model, OS version, and coarse region. These are not used to identify you personally and are not linked to a name or email address (which the developer does not have anyway).
 
