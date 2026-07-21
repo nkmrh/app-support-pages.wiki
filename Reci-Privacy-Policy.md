@@ -19,15 +19,13 @@ The usage measurement and crash reporting described below **never include the co
 
 Capturing receipts uses your device's camera and document scanner (VisionKit). Reading text from the image (date, store, amount, and so on) is processed entirely on your device using Apple's **on-device text recognition (Vision)**. **Images and recognition results are never sent to an external server.** Captured images are stored on your device and can be deleted at any time.
 
-### iCloud backup (optional, off by default)
+### No iCloud sync
 
-By default the app stores data **only on your device**. Only if **you** turn on "iCloud backup" (a Pro feature) in Settings will your receipt data sync and back up to Apple's iCloud (your private database).
+The app stores your receipt data **only on your device** and does not sync it to the developer's or any third party's cloud.
 
-- The destination is your own iCloud account; the developer cannot see its contents (no developer server is involved)
-- Information stored in iCloud is handled under Apple's Privacy Policy
+If you have iOS's own "iCloud Backup" turned on, Apple's system may include this app's data in your device backup, allowing it to be restored (e.g., when you switch phones). This is an Apple feature governed by Apple's Privacy Policy (the developer cannot see the contents).
+
 - Apple's Privacy Policy: https://www.apple.com/legal/privacy/
-
-If you leave it off, your receipt data never leaves your device.
 
 ### Export for accounting software (CSV)
 
@@ -42,7 +40,7 @@ Examples of measured actions:
 - Capturing / saving a receipt (and counts)
 - Completing the confirmation card, changing an account category
 - Exporting to CSV / accounting-software formats (which format, counts)
-- Adding a business (project), toggling iCloud backup
+- Adding a business (project)
 - Showing the paywall (Reci Pro), purchasing or restoring Pro
 
 In doing so, Firebase obtains information such as the app instance ID (an identifier assigned per app install), device model, OS version, and coarse region. These are not used to identify you personally and are not linked to a name or email (which I do not have in the first place).
@@ -65,7 +63,7 @@ Some features are available through "Reci Pro", a monthly subscription via Apple
 ### Deleting your data
 
 - **Delete one at a time**: swipe left on a receipt in the list, or delete it from the detail screen
-- **Delete on-device data**: deleting the app deletes the data on your device. If you had turned on iCloud backup, you can remove Reci's data from iOS Settings → your Apple Account → iCloud → Manage Account Storage
+- **Delete on-device data**: deleting the app deletes the data on your device
 - **Delete measurement data**: the usage / crash data above is keyed to the app instance ID. Deleting the app deletes this ID; reinstalling assigns a new one (not linked to prior data). No request or procedure is needed
 
 ### Children's privacy

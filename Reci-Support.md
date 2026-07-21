@@ -21,7 +21,7 @@ Reci is not meant to be "fully automatic" — it's designed so you **glance at a
 ### What's the difference between Free and Pro (Reci Pro)?
 
 - **Free**: capture, record, and view up to 20 per month, and export to generic CSV
-- **Reci Pro (monthly)**: unlimited capture and records, **export to freee / Money Forward / Yayoi formats**, per-business projects, saving and sharing receipt PDFs, and iCloud backup
+- **Reci Pro (monthly)**: unlimited capture and records, **export to freee / Money Forward / Yayoi formats**, per-business projects, saving and sharing receipt PDFs, and search & tags
 
 ### Which accounting software can I export to?
 
@@ -37,13 +37,14 @@ Yes. You can choose an account category when capturing (Reci suggests one from t
 
 From Settings, use "Restore Purchases" to restore purchases made with the same Apple Account.
 
-### About iCloud backup
+### Where is my data stored? / Can I carry it to a new phone?
 
-By default Reci stores data only on your device. Turning on "iCloud backup" (Pro) in Settings syncs and backs up to your own iCloud, carrying data across devices on the same Apple Account. The change takes effect after restarting the app.
+Your receipt data is stored **on your device** (there is no cloud sync). To avoid losing data:
 
-### Where is my data stored?
+- **Keep iOS "iCloud Backup" enabled** — Apple's system then includes this app's data in your device backup, so it can be **restored on a new phone** when you switch
+- **Export to CSV** anytime to keep your own copy
 
-Your receipt data is stored **on your device**. If you leave iCloud backup off, the data never leaves your device (and won't move to another device automatically). Deleting the app deletes the on-device data.
+Deleting the app deletes the on-device data.
 
 ---
 
