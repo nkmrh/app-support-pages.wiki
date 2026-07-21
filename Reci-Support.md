@@ -25,7 +25,9 @@ Reci is not meant to be "fully automatic" — it's designed so you **glance at a
 
 ### Which accounting software can I export to?
 
-In addition to generic CSV, Reci supports the journal-import formats of **freee, Money Forward, and Yayoi** (accounting-software formats are Pro). You can also choose the character encoding (UTF-8 / Shift-JIS). Depending on the destination's settings, account or tax-category names may need adjusting.
+In addition to generic CSV, Reci supports the journal-import formats of **freee, Money Forward, and Yayoi** (accounting-software formats are Pro). You can also choose the character encoding (UTF-8 / Shift-JIS).
+
+**Accounting-software formats are currently in beta.** freee and Money Forward let you map "which column maps to which field" on their import screen, so unmatched account or tax categories can be mapped there. Yayoi (desktop) requires names to match your registered account names. Depending on the destination's settings, account or tax-category names may need adjusting, so **please try a small batch first.** If in doubt, the generic CSV works freely in Excel and similar tools.
 
 ### Can I separate accounts and businesses?
 
