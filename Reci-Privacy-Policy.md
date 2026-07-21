@@ -52,9 +52,9 @@ In doing so, Firebase obtains information such as the app instance ID (an identi
 
 So that crashes can be diagnosed and fixed, we use Google's Firebase Crashlytics to collect crash information (technical logs at the time of the crash, device model, OS version, etc.). This is used only to fix defects and **never includes the content of your receipts** (images, amounts, store names, notes).
 
-### Purchases (In-App Purchase / subscription)
+### Purchases (In-App Purchase)
 
-Some features are available through "Reci Pro", a monthly subscription via Apple's App Store. Payment is processed by Apple; the developer never receives payment details such as credit card numbers. Whether you have purchased is determined from the App Store entitlement (receipt) on your device — no developer server is involved. Information about App Store purchases is handled under Apple's Privacy Policy.
+Some features are available through "Reci Pro", a **one-time purchase** via Apple's App Store (not a subscription). Payment is processed by Apple; the developer never receives payment details such as credit card numbers. Whether you have purchased is determined from the App Store entitlement (receipt) on your device — no developer server is involved. Information about App Store purchases is handled under Apple's Privacy Policy.
 
 ### App Tracking Transparency (ATT) and ads
 

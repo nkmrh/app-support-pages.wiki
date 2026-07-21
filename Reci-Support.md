@@ -21,7 +21,7 @@ Reci is not meant to be "fully automatic" — it's designed so you **glance at a
 ### What's the difference between Free and Pro (Reci Pro)?
 
 - **Free**: capture, record, and view up to 20 per month, and export to generic CSV
-- **Reci Pro (monthly)**: unlimited capture and records, **export to freee / Money Forward / Yayoi formats**, per-business projects, saving and sharing receipt PDFs, and search & tags
+- **Reci Pro (one-time purchase)**: unlimited capture and records, **export to freee / Money Forward / Yayoi formats**, per-business projects, saving and sharing receipt PDFs, and search & tags (buy once, keep forever)
 
 ### Which accounting software can I export to?
 
