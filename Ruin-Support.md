@@ -27,7 +27,7 @@ Open the paywall (the **crown** button in the bottom bar) and tap **Restore Purc
 
 ### Does Ruin upload my photos?
 
-No. Ruin runs **entirely on your device**. There are no accounts and no servers — your photos never leave your phone.
+No. Your photos are **processed entirely on your device** and are never uploaded — they're only saved to your own Photos library when you choose to. Ruin has no account or login. (For anonymous usage and crash analytics, see the Privacy Policy.)
 
 ---
 
