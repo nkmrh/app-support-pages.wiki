@@ -4,7 +4,7 @@
 
 **Record a meeting, and get a transcript plus key points, decisions, and to-dos — all on your iPhone.**
 
-Tap the big record button and your words appear as you speak. When you stop, the summary appears section by section, and each item links back to what was actually said. Everything works in Airplane Mode, and not a single word of your conversation leaves your device.
+Tap the big record button and your words appear as you speak. Press and hold the button to stop, and the summary appears section by section. The time at the end of each item links back to what was actually said. Everything works in Airplane Mode, and not a single word of your conversation leaves your device.
 
 > You are responsible for obtaining the consent of the people you record, and for following the laws of your region and the rules of your workplace. Transcripts and summaries are generated automatically and may contain mistakes. Please check important details against the recording.
 
@@ -42,7 +42,7 @@ Recordings are saved every 10 minutes, so even if the app closes unexpectedly, e
 
 ### Some to-dos have no owner or due date
 
-An owner or due date is shown only when it was actually said in the meeting. If it wasn't said, the field is left blank — Sumiroku never makes one up. Tap "Source" next to any item to jump to that part of the transcript and play the audio from there.
+An owner or due date is shown only when it was actually said in the meeting. If it wasn't said, the field is left blank — Sumiroku never makes one up. Tap the time at the end of any item to jump to that part of the transcript and play the audio from there.
 
 ### What's the difference between Free and Pro (Sumiroku Pro)?
 
